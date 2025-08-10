@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# WhatsApp authentication data - contains sensitive session keys and credentials
+auth_info_baileys/
+*.session.json
